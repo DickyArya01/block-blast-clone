@@ -1,0 +1,121 @@
+[gd_resource type="Resource" script_class="BlockShapeData" format=3 uid="uid://ba8apmdaapneq"]
+
+[ext_resource type="Script" uid="uid://cym6mxchnuf01" path="res://scripts/resources/BlockShapeKind.cs" id="1_5tpc0"]
+[ext_resource type="Script" uid="uid://boddw274pccsa" path="res://scripts/resources/BlockShapeData.cs" id="1_nwcsy"]
+[ext_resource type="Script" uid="uid://dxs7eqkwe6aq7" path="res://scripts/resources/BlockShape.cs" id="2_e5xhq"]
+
+[sub_resource type="Resource" id="Resource_e5xhq"]
+script = ExtResource("2_e5xhq")
+Cells = Array[Vector2i]([Vector2i(0, 0), Vector2i(1, 0), Vector2i(2, 0)])
+metadata/_custom_type_script = "uid://dxs7eqkwe6aq7"
+
+[sub_resource type="Resource" id="Resource_7ngo7"]
+script = ExtResource("1_5tpc0")
+Name = " Tromino"
+Shape = SubResource("Resource_e5xhq")
+metadata/_custom_type_script = "uid://cym6mxchnuf01"
+
+[sub_resource type="Resource" id="Resource_s0h71"]
+script = ExtResource("2_e5xhq")
+Cells = Array[Vector2i]([Vector2i(0, 0), Vector2i(1, 0), Vector2i(2, 0), Vector2i(3, 0)])
+metadata/_custom_type_script = "uid://dxs7eqkwe6aq7"
+
+[sub_resource type="Resource" id="Resource_nttxu"]
+script = ExtResource("1_5tpc0")
+Name = "Tetromino"
+Shape = SubResource("Resource_s0h71")
+metadata/_custom_type_script = "uid://cym6mxchnuf01"
+
+[sub_resource type="Resource" id="Resource_m1xqs"]
+script = ExtResource("2_e5xhq")
+Cells = Array[Vector2i]([Vector2i(0, 0), Vector2i(1, 0), Vector2i(0, 1), Vector2i(1, 1)])
+metadata/_custom_type_script = "uid://dxs7eqkwe6aq7"
+
+[sub_resource type="Resource" id="Resource_wmghl"]
+script = ExtResource("1_5tpc0")
+Name = "Square Tetromino"
+Shape = SubResource("Resource_m1xqs")
+metadata/_custom_type_script = "uid://cym6mxchnuf01"
+
+[sub_resource type="Resource" id="Resource_poi5x"]
+script = ExtResource("2_e5xhq")
+Cells = Array[Vector2i]([Vector2i(0, 0), Vector2i(1, 0), Vector2i(2, 0), Vector2i(0, 1), Vector2i(1, 1), Vector2i(2, 1)])
+metadata/_custom_type_script = "uid://dxs7eqkwe6aq7"
+
+[sub_resource type="Resource" id="Resource_x83my"]
+script = ExtResource("1_5tpc0")
+Name = "Rectangle Hexomino"
+Shape = SubResource("Resource_poi5x")
+metadata/_custom_type_script = "uid://cym6mxchnuf01"
+
+[sub_resource type="Resource" id="Resource_ip6t5"]
+script = ExtResource("2_e5xhq")
+Cells = Array[Vector2i]([Vector2i(0, 0), Vector2i(1, 0), Vector2i(2, 0), Vector2i(0, 1), Vector2i(1, 1), Vector2i(2, 1), Vector2i(0, 2), Vector2i(1, 2), Vector2i(2, 2)])
+metadata/_custom_type_script = "uid://dxs7eqkwe6aq7"
+
+[sub_resource type="Resource" id="Resource_kul56"]
+script = ExtResource("1_5tpc0")
+Name = "Square Nonomino"
+Shape = SubResource("Resource_ip6t5")
+metadata/_custom_type_script = "uid://cym6mxchnuf01"
+
+[sub_resource type="Resource" id="Resource_q0sd3"]
+script = ExtResource("2_e5xhq")
+Cells = Array[Vector2i]([Vector2i(1, 0), Vector2i(0, 1), Vector2i(1, 1), Vector2i(2, 1)])
+metadata/_custom_type_script = "uid://dxs7eqkwe6aq7"
+
+[sub_resource type="Resource" id="Resource_4n2xw"]
+script = ExtResource("1_5tpc0")
+Name = "T Tetromino"
+Shape = SubResource("Resource_q0sd3")
+metadata/_custom_type_script = "uid://cym6mxchnuf01"
+
+[sub_resource type="Resource" id="Resource_gq22o"]
+script = ExtResource("2_e5xhq")
+Cells = Array[Vector2i]([Vector2i(0, 1), Vector2i(1, 1), Vector2i(1, 0), Vector2i(2, 0)])
+metadata/_custom_type_script = "uid://dxs7eqkwe6aq7"
+
+[sub_resource type="Resource" id="Resource_yy767"]
+script = ExtResource("1_5tpc0")
+Name = "Z Tetromino"
+Shape = SubResource("Resource_gq22o")
+metadata/_custom_type_script = "uid://cym6mxchnuf01"
+
+[sub_resource type="Resource" id="Resource_ri5ae"]
+script = ExtResource("2_e5xhq")
+Cells = Array[Vector2i]([Vector2i(0, 0), Vector2i(1, 0), Vector2i(0, 1), Vector2i(0, 2)])
+metadata/_custom_type_script = "uid://dxs7eqkwe6aq7"
+
+[sub_resource type="Resource" id="Resource_br4vq"]
+script = ExtResource("1_5tpc0")
+Name = "L Tetromino"
+Shape = SubResource("Resource_ri5ae")
+metadata/_custom_type_script = "uid://cym6mxchnuf01"
+
+[sub_resource type="Resource" id="Resource_6rwsh"]
+script = ExtResource("2_e5xhq")
+Cells = Array[Vector2i]([Vector2i(0, 0), Vector2i(1, 0), Vector2i(0, 1)])
+metadata/_custom_type_script = "uid://dxs7eqkwe6aq7"
+
+[sub_resource type="Resource" id="Resource_jaoof"]
+script = ExtResource("1_5tpc0")
+Name = "L Tromino"
+Shape = SubResource("Resource_6rwsh")
+metadata/_custom_type_script = "uid://cym6mxchnuf01"
+
+[sub_resource type="Resource" id="Resource_b2c55"]
+script = ExtResource("2_e5xhq")
+Cells = Array[Vector2i]([Vector2i(0, 0), Vector2i(1, 0), Vector2i(2, 0), Vector2i(0, 1), Vector2i(0, 2)])
+metadata/_custom_type_script = "uid://dxs7eqkwe6aq7"
+
+[sub_resource type="Resource" id="Resource_q87a3"]
+script = ExtResource("1_5tpc0")
+Name = "L Pentomino"
+Shape = SubResource("Resource_b2c55")
+metadata/_custom_type_script = "uid://cym6mxchnuf01"
+
+[resource]
+resource_local_to_scene = true
+script = ExtResource("1_nwcsy")
+Kinds = Array[ExtResource("1_5tpc0")]([SubResource("Resource_7ngo7"), SubResource("Resource_nttxu"), SubResource("Resource_wmghl"), SubResource("Resource_x83my"), SubResource("Resource_kul56"), SubResource("Resource_4n2xw"), SubResource("Resource_yy767"), SubResource("Resource_br4vq"), SubResource("Resource_jaoof"), SubResource("Resource_q87a3")])
+metadata/_custom_type_script = "uid://boddw274pccsa"

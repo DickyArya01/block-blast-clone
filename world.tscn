@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://cmjg4tu60orbk"]
+
+[ext_resource type="Script" uid="uid://di77o1qm3je1y" path="res://scripts/runtime/implementations/controllers/BoardController.cs" id="1_f3sb7"]
+[ext_resource type="Script" uid="uid://ct0ucdnu13a87" path="res://scripts/runtime/implementations/controllers/ShapeProviderController.cs" id="2_fj7yv"]
+[ext_resource type="Resource" uid="uid://ba8apmdaapneq" path="res://resources/blockshapes.tres" id="3_tlwt5"]
+
+[node name="World" type="Node2D" unique_id=1711786536]
+
+[node name="Board" type="Node" parent="." unique_id=910624564]
+script = ExtResource("1_f3sb7")
+_cellSize = 48.0
+
+[node name="ShapeProvider" type="Node" parent="." unique_id=724489727]
+script = ExtResource("2_fj7yv")
+_shapes = ExtResource("3_tlwt5")
